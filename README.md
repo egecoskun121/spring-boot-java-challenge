@@ -16,7 +16,7 @@ Thank you 🙏 for taking the time to implement this coding challenge to build a
 
 A bus company wants to start using technology and allow their users to book online tickets. Please help them build a [REST API Level 2](https://martinfowler.com/articles/richardsonMaturityModel.html#level2)(pereferible) that lets them control their trip bookings, supporting the following operations:
 * Create a new booking with the following information: name, email, origin, destination, departure date and time and duration.
-* Update an existing booking
+* Update an existing booking.
 * Find a booking using its ID.
 * Delete an existing booking.
 
